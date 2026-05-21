@@ -1,0 +1,6 @@
+{
+  "name": "기억하는 성심당",
+  "description": "1956년부터 대전의 마음을 구워온 성심당의 전통과 마음을 기록하고 대표하는 빵들을 소개하는 아카이브 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

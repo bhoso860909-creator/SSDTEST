@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", Georgia, serif;
+  --font-sans: "Public Sans", "Noto Sans KR", system-ui, sans-serif;
+  
+  --color-brand-surface: #fdf9f0;
+  --color-brand-surface-dim: #dddad1;
+  --color-brand-surface-bright: #fdf9f0;
+  --color-brand-primary: #442a22;
+  --color-brand-secondary: #944a00;
+  --color-brand-tertiary: #01363a;
+  --color-brand-outline: #827470;
+  --color-brand-muted: #504441;
+  --color-brand-surface-container: #f1eee5;
+}
+
+/* Custom scrollbar to match the brown rustic archive theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf9f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #dddad1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #827470;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
